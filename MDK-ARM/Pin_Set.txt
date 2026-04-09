@@ -1,0 +1,5 @@
+ADC_VIN----->PA0
+ADC_IIN----->PA1
+ADC_VOUT---->PA2
+ADC_IOUT---->PA3
+ADC_TEMP---->PA4
